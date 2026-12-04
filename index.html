@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2efe8">
+<meta name="description" content="ANIMEDEX — קטלוג דמויות אנימה.">
+<title>ANIMEDEX — Anime Character Index</title>
+<link rel="stylesheet" href="./style.css?v=2">
+<script defer src="./app.js?v=2"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#home" aria-label="ANIMEDEX home"><span class="mark">A.</span><span>ANIMEDEX</span></a>
+  <button class="menu-button" id="menuButton" aria-label="פתח תפריט">☰</button>
+  <nav id="nav">
+    <a href="#home">ראשי</a><a href="#characters">קטלוג</a><a href="#favorites">המועדפים <b id="favoriteCount">0</b></a><a href="#about">אודות</a><a class="nav-work" href="#work">עבודות / יצירת קשר <span>↗</span></a>
+  </nav>
+</header>
+<main>
+<section id="home" class="view active">
+  <div class="masthead"><span class="issue">THE ANIME CHARACTER INDEX · VOL. 01</span><span class="date" id="today"></span></div>
+  <div class="hero">
+    <div class="hero-text"><p class="kicker">A DIRECTORY FOR ANIME FANS</p><h1>כל דמות.<br><em>סיפור משלה.</em></h1><p class="intro">מקום לגלות דמויות מעולמות האנימה, להכיר את הסיפורים שמאחוריהן ולשמור את האהובות עליך.</p><a class="round-link" href="#characters">לכניסה לקטלוג <span>←</span></a></div>
+    <div class="hero-image"><div class="hero-image-inner"><span class="vertical-note">CHARACTER STUDIES / 001</span><span class="hero-kanji">物語</span><span class="image-caption">ANIMEDEX<br><small>CHARACTER ARCHIVE</small></span></div></div>
+  </div>
+  <div class="section-top"><div><p class="kicker">THE INDEX</p><h2>דמויות שכדאי להכיר</h2></div><a href="#characters" class="plain-link">לכל הדמויות ↗</a></div>
+  <div id="homeGrid" class="character-list"><p class="status">טוען את הקטלוג…</p></div>
+</section>
+
+<section id="characters" class="view">
+  <div class="page-intro"><p class="kicker">BROWSE THE ARCHIVE / 01</p><h1>קטלוג הדמויות</h1><p>חיפוש דמויות מתוך מאגר AniList.</p></div>
+  <form id="searchForm" class="search-form"><label for="searchInput">שם הדמות</label><div class="search-line"><input id="searchInput" placeholder="לדוגמה: Naruto, Luffy, Levi…" autocomplete="off"><button type="submit">חיפוש <span>↗</span></button></div></form>
+  <div class="section-top compact"><h2 id="listTitle">הדמויות הפופולריות</h2><span id="resultMeta" class="muted"></span></div>
+  <div id="resultsGrid" class="character-list"><p class="status">טוען…</p></div>
+  <div class="load-row"><button id="loadMore" class="outline-button" hidden>טען עוד</button></div>
+</section>
+
+<section id="favorites" class="view">
+  <div class="page-intro"><p class="kicker">YOUR PERSONAL COLLECTION / 02</p><h1>המועדפים שלי</h1><p>הדמויות שבחרת לשמור.</p></div>
+  <div id="favoritesGrid" class="character-list"></div>
+</section>
+
+<section id="detail" class="view">
+  <button class="back-link" id="backButton">← חזרה לקטלוג</button>
+  <div id="detailContent"><p class="status">טוען פרטי דמות…</p></div>
+</section>
+
+<section id="about" class="view">
+  <div class="page-intro"><p class="kicker">ABOUT THIS PROJECT</p><h1>על ANIMEDEX</h1><p>קטלוג דיגיטלי עצמאי לאוהבי אנימה.</p></div>
+  <div class="editorial-copy"><span class="big-number">01</span><div><h2>לגלות מעבר לשם</h2><p>ANIMEDEX נוצר כדי להפוך את החיפוש אחר דמויות אנימה לפשוט, נעים ומסודר. אפשר לגלות דמויות, לקרוא עליהן ולבנות אוסף אישי של מועדפים.</p></div></div>
+  <div class="section-top"><div><p class="kicker">NOTES FROM THE BUILD</p><h2>איך זה נבנה</h2></div></div>
+  <div class="tech-notes"><p><b>01 / HTML</b><span>מבנה התוכן והעמודים.</span></p><p><b>02 / CSS</b><span>שפה חזותית, טיפוגרפיה ופריסה.</span></p><p><b>03 / JAVASCRIPT</b><span>ניווט, חיפוש ושמירת מועדפים.</span></p><p><b>04 / ANILIST API</b><span>נתוני דמויות ותמונות מהקטלוג הציבורי.</span></p></div>
+  <p class="signature">נבנה על ידי <b>shahafavitan</b></p>
+</section>
+
+<section id="work" class="view">
+  <div class="page-intro"><p class="kicker">AVAILABLE FOR SELECT PROJECTS</p><h1>יש לך רעיון?<br><em>בוא נדבר עליו.</em></h1><p>אני בונה אתרים ופרויקטים דיגיטליים. אם יש לך רעיון שתרצה להפוך למשהו אמיתי, אפשר להתחיל משיחה.</p></div>
+  <div class="work-layout">
+    <div class="work-main"><p class="kicker">01 / THE PROCESS</p><h2>מתחילים בשיחה.</h2><ol><li>פונים אליי בדיסקורד ומתארים את הרעיון.</li><li>עוברים יחד על הדרישות ועל היקף הפרויקט.</li><li>סוגרים את הפרטים ואת המחיר לפני שמתחילים.</li></ol><a id="discordLink" class="round-link" href="https://discord.com/" target="_blank" rel="noopener">יצירת קשר בדיסקורד <span>↗</span></a><p class="small-note">יש להחליף בקוד את קישור Discord בכתובת הפרופיל או השרת התקינה שלך.</p></div>
+    <aside class="price-note"><p class="kicker">02 / PRICING</p><h2>לכל פרויקט יש מחיר משלו.</h2><p>המחיר נקבע לפי סוג הפרויקט, היקף העבודה, המורכבות והדרישות. אין מחיר אחיד לכל העבודות.</p><p>את כל הפרטים ואת המחיר הסופי סוגרים באופן אישי בדיסקורד.</p></aside>
+  </div>
+  <div class="portfolio"><div><p class="kicker">03 / SELECTED WORK</p><h2>תיק העבודות</h2><p>קישור לתיק העבודות יתווסף כאן בהמשך.</p></div><span>↗</span></div>
+</section>
+</main>
+<footer><a class="wordmark" href="#home"><span class="mark">A.</span><span>ANIMEDEX</span></a><span>נבנה על ידי shahafavitan</span><span>© <span id="year"></span></span></footer>
+<div id="notice" class="notice" role="status"></div>
+</body></html>
